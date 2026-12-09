@@ -21,7 +21,7 @@ EOT
         can(regex("[a-z\\d]{4,7}", v.environment_id))
       )
     ])
-    error_message = ""
+    error_message = "must match [a-z\\d]{4,7}"
   }
   # Note: 1 additional provider-side validator is enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
